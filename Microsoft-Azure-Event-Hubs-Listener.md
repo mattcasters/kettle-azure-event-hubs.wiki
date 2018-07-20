@@ -2,9 +2,9 @@ This step listens indefinitely to an Event Hub on the Microsoft Azure cloud plat
 
 ## Screen shot
 
-https://s3.us-east-2.amazonaws.com/kettle-images/Microsoft+Azure+Event+Hubs+Listener+-+Icon.png
+![](https://s3.us-east-2.amazonaws.com/kettle-images/Microsoft+Azure+Event+Hubs+Listener+-+Icon.png)
 
-https://s3.us-east-2.amazonaws.com/kettle-images/Microsoft+Azure+Event+Hubs+Listener+-+Dialog.png
+![](https://s3.us-east-2.amazonaws.com/kettle-images/Microsoft+Azure+Event+Hubs+Listener+-+Dialog.png)
 
 ## Options:
 
