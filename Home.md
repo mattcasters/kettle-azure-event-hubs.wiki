@@ -10,7 +10,7 @@
 On the Microsoft Azure dashboard: 
 * Hit + Create a resource
 * Search for Event Hubs
-* Create a namespace (Create a Send and Listen Policy in the Shared Access Policies)
+* Create a Event Hubs Namespace (Create a Send and Listen Policy in the Shared Access Policies)
 * Create an Event Hubs Instance
 * Create a storage account
 * Create a storage container
