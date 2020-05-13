@@ -44,3 +44,15 @@ In order to make sure that all records are processed safely before we checkpoint
 * transformation output step: (optional) the name of the step to read from in the batch transformation and to use as output of this Listener step.
 * Maximum wait time (ms): (optional but highly recommended!) The maximum time to wait before the batch transformation is executed despite the fact that you might not have the specified number of records in the batch.  This is useful to prevent stale records from getting stuck in the batch transformation input for longer periods of time when you might not have new events arriving from a hub. 
 
+
+## Important notes
+
+The batch transformation starts with an Injector step.  It receives the following fields:
+
+* message (String)		
+* partitionId (String)		
+* offset (String)		
+* sequenceNumber (Integer)
+* host (String)		
+* enquedTime (Timestamp)		
+
